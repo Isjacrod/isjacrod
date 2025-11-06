@@ -19,7 +19,8 @@ These are some of my learning "logbooks." They showcase what I've been exploring
 
 | Project | What is it? | Main Focus |
 | :--- | :--- | :--- |
-| **[ImersaoDev](https://github.com/Isjacrod/ImersaoDev)** | Quick and fun projects to solidify programming logic in **JavaScript**. | JavaScript |
+| **[Imersão Dev 2022](https://isjacrod.github.io/ImersaoDev2/)** | Fun projects made in 2022 in Alura | CSS/JavaScript |
+| **[ImersaoDev](https://github.com/Isjacrod/ImersaoDev)** | Quick and fun projects to solidify programming logic in **JavaScript**. | HTML/JavaScript |
 | **[HTML CSS Feliz](https://github.com/Isjacrod/curso-html-css-feliz)** | My practice lab for **HTML and CSS** to build responsive pages. | HTML/CSS |
 | **[Mirror Fashion](https://isjacrod.github.io/Mirror-Fashion/)** | Small explorations and tests with **CSS** that didn't become full projects. | CSS |
 
