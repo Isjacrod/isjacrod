@@ -20,8 +20,10 @@ These are some of my learning "logbooks." They showcase what I've been exploring
 | Project | What is it? | Main Focus |
 | :--- | :--- | :--- |
 | **[ImersaoDev](https://github.com/Isjacrod/ImersaoDev)** | Quick and fun projects to solidify programming logic in **JavaScript**. | JavaScript |
-| **[curso-html-css-feliz](https://github.com/Isjacrod/curso-html-css-feliz)** | My practice lab for **HTML and CSS** to build responsive pages. | HTML/CSS |
-| **[AnChan (Gist)](https://gist.github.com/Isjacrod/26d9ceccca404009cde4f45b5b9a3cdb)** | Small explorations and tests with **CSS** that didn't become full projects. | CSS |
+| **[HTML CSS Feliz](https://github.com/Isjacrod/curso-html-css-feliz)** | My practice lab for **HTML and CSS** to build responsive pages. | HTML/CSS |
+| **[Mirror Fashion](https://isjacrod.github.io/Mirror-Fashion/)** | Small explorations and tests with **CSS** that didn't become full projects. | CSS |
+
+
 
 ---
 
