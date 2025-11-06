@@ -13,12 +13,25 @@ I'm currently focused on acquiring knowledge and getting hands-on experience wit
           
 ---
 
+### 💡 Projects and Discoveries
+
+These are some of my learning "logbooks." They showcase what I've been exploring:
+
+| Project | What is it? | Main Focus |
+| :--- | :--- | :--- |
+| **[ImersaoDev](https://github.com/Isjacrod/ImersaoDev)** | Quick and fun projects to solidify programming logic in **JavaScript**. | JavaScript |
+| **[curso-html-css-feliz](https://github.com/Isjacrod/curso-html-css-feliz)** | My practice lab for **HTML and CSS** to build responsive pages. | HTML/CSS |
+| **[AnChan (Gist)](https://gist.github.com/Isjacrod/26d9ceccca404009cde4f45b5b9a3cdb)** | Small explorations and tests with **CSS** that didn't become full projects. | CSS |
+
+---
 
 <div>
 <a href="https://github.com/isjacrod">
 <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isjacrod&layout=compact&langs_count=7&theme=dracula"/>
 <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=isjacrod&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
 </div>
+
+
 
 <!--
 **Isjacrod/isjacrod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
